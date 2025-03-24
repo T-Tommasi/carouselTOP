@@ -1,0 +1,40 @@
+/*Utility classes*/
+
+:root {
+	--main-text-color: #50514f;
+	--main-background-color: #247ba0;
+	--decoration-color: #f25f5c;
+	--contour-color: #70c1b3;
+	--important-element-color: #ffe066;
+	--debug-color: red;
+}
+
+.grid {
+	display: grid;
+}
+
+.rowcol12 {
+	grid-template: repeat(12, 1fr) / repeat(12, 1fr);
+}
+
+.rowcol6 {
+	grid-template: repeat(6, 1fr) / repeat(6, 1fr);
+}
+
+.flexRow,
+.flexColumn {
+	display: flex;
+}
+
+.flexRow {
+	flex-direction: row;
+}
+
+.flexColumn {
+	flex-direction: column;
+}
+
+.flexCentral {
+	justify-content: center;
+	align-items: center;
+}
